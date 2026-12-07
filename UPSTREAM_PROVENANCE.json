@@ -1,11 +1,11 @@
 {
   "assets": {
-    "geoip.dat": "d4ec4c5e5d5a38c1399964ea9fd8c94288426a3b31b483904b67819fc07f4466",
-    "geosite.dat": "94e6f902cfa9d4d70ebf3c0138d9cc24175b51885c490cb673ee54f5e1b6ce6f"
+    "geoip.dat": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
+    "geosite.dat": "74b9bfa22098c8a248e20870cf7f2a720d30e6fb778a93a9dfeb57ddd2b2c450"
   },
-  "release_tag": "202611222203",
+  "release_tag": "202612062204",
   "source": "Loyalsoldier/v2ray-rules-dat",
-  "timestamp_utc": "2026-11-23T11:57:17Z",
+  "timestamp_utc": "2026-12-07T12:50:33Z",
   "urls": {
     "geoip.dat": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat",
     "geosite.dat": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat"
